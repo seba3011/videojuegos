@@ -1,0 +1,208 @@
+[gd_scene load_steps=25 format=3 uid="uid://bxog1par7xvlg"]
+
+[ext_resource type="Script" uid="uid://b6it5tqtpcxqo" path="res://static_body_2d.gd" id="1_ypqmy"]
+[ext_resource type="PackedScene" uid="uid://5o2buqui4xf1" path="res://Cliente.tscn" id="2_7r4uk"]
+[ext_resource type="PackedScene" uid="uid://t0fetn8sekbi" path="res://PlatoUI.tscn" id="3_jdko2"]
+[ext_resource type="Texture2D" uid="uid://i7u6a84c4cbc" path="res://personaje/chef/coco entrega.png" id="4_2244m"]
+[ext_resource type="Texture2D" uid="uid://c8h0hxjt736b4" path="res://personaje/chef/platano entrega.png" id="5_umrhs"]
+[ext_resource type="Texture2D" uid="uid://c6x0o2c510m5y" path="res://personaje/chef/uva entrega.png" id="6_ls4e3"]
+[ext_resource type="Texture2D" uid="uid://cc0nndjsmujc2" path="res://personaje/chef/chef cocinando.png" id="7_x3nle"]
+[ext_resource type="Texture2D" uid="uid://dvdhrxe55ith0" path="res://personaje/chef/entregar plato.png" id="8_kel6r"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0xpu"]
+atlas = ExtResource("7_x3nle")
+region = Rect2(0, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cp4pu"]
+atlas = ExtResource("7_x3nle")
+region = Rect2(128, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmign"]
+atlas = ExtResource("7_x3nle")
+region = Rect2(256, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jlsec"]
+atlas = ExtResource("7_x3nle")
+region = Rect2(384, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4k37x"]
+atlas = ExtResource("8_kel6r")
+region = Rect2(0, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_okg5c"]
+atlas = ExtResource("8_kel6r")
+region = Rect2(128, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dhmhx"]
+atlas = ExtResource("8_kel6r")
+region = Rect2(256, 0, 128, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ypqmy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o0xpu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cp4pu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nmign")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jlsec")
+}],
+"loop": true,
+"name": &"chef_cocinando",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4k37x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4k37x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_okg5c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dhmhx")
+}],
+"loop": false,
+"name": &"chef_pedido_listo",
+"speed": 3.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3myq1"]
+atlas = ExtResource("4_2244m")
+region = Rect2(128, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ec4md"]
+atlas = ExtResource("4_2244m")
+region = Rect2(0, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4b71"]
+atlas = ExtResource("5_umrhs")
+region = Rect2(128, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eqaoq"]
+atlas = ExtResource("5_umrhs")
+region = Rect2(0, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_34ppk"]
+atlas = ExtResource("6_ls4e3")
+region = Rect2(128, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mkok"]
+atlas = ExtResource("6_ls4e3")
+region = Rect2(0, 0, 128, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4qquv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3myq1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3myq1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ec4md")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ec4md")
+}],
+"loop": false,
+"name": &"coco_listo",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4b71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4b71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eqaoq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ec4md")
+}],
+"loop": false,
+"name": &"platano_listo",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_34ppk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_34ppk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7mkok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ec4md")
+}],
+"loop": false,
+"name": &"uva_listo",
+"speed": 3.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"vacio",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dyby8"]
+size = Vector2(101.5, 52)
+
+[node name="chef" type="StaticBody2D"]
+script = ExtResource("1_ypqmy")
+cliente_scene = ExtResource("2_7r4uk")
+plato_ui_scene = ExtResource("3_jdko2")
+
+[node name="SpriteChef" type="AnimatedSprite2D" parent="."]
+position = Vector2(8, -18)
+scale = Vector2(0.777344, 0.851563)
+sprite_frames = SubResource("SpriteFrames_ypqmy")
+animation = &"chef_pedido_listo"
+autoplay = "chef_cocinando"
+frame = 3
+frame_progress = 1.0
+
+[node name="SpritePlato" type="AnimatedSprite2D" parent="."]
+position = Vector2(8, -18)
+scale = Vector2(0.777344, 0.851563)
+sprite_frames = SubResource("SpriteFrames_4qquv")
+animation = &"vacio"
+autoplay = "vacio"
+
+[node name="ZonaInteraccionChef" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaInteraccionChef"]
+position = Vector2(10.25, -17)
+shape = SubResource("RectangleShape2D_dyby8")
+debug_color = Color(0.565817, 0.39219, 1, 0.42)
+
+[node name="itemsview" type="Node2D" parent="."]
+
+[node name="CookingTimer" type="Timer" parent="."]
+
+[node name="PedidosUI" type="Control" parent="."]
+clip_children = 2
+layout_mode = 3
+anchors_preset = 0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PedidosUI"]
+layout_mode = 0
+offset_left = -31.0
+offset_top = -61.0
+offset_right = 83.0
+offset_bottom = -43.0
+theme_override_constants/separation = 10

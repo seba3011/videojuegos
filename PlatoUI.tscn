@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://t0fetn8sekbi"]
+
+[ext_resource type="Texture2D" uid="uid://dvj5sygbwftei" path="res://icon.svg" id="1_prbwu"]
+[ext_resource type="Script" uid="uid://dkvrtdc4srah4" path="res://plato_ui.gd" id="2_j215y"]
+
+[node name="TextureRect" type="TextureRect"]
+custom_minimum_size = Vector2(30, 30)
+offset_right = 30.0
+offset_bottom = 30.0
+texture = ExtResource("1_prbwu")
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("2_j215y")

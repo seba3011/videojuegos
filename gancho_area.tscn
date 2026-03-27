@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://cga2ww1imvs3p"]
+
+[ext_resource type="Script" uid="uid://gmagmatj48uf" path="res://gancho_area.gd" id="1_rqlup"]
+[ext_resource type="Texture2D" uid="uid://dvj5sygbwftei" path="res://icon.svg" id="2_8hxj6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3vo3a"]
+radius = 23.0217
+
+[node name="GanchoArea" type="Area2D"]
+collision_layer = 4
+script = ExtResource("1_rqlup")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_3vo3a")
+debug_color = Color(0, 0.635143, 0.420728, 0.42)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+self_modulate = Color(0, 0.403922, 1, 1)
+position = Vector2(0, -3.8147e-06)
+scale = Vector2(0.296875, 0.320313)
+texture = ExtResource("2_8hxj6")

@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3 uid="uid://bxog1par7xvlg"]
+
+[ext_resource type="Texture2D" uid="uid://dvj5sygbwftei" path="res://icon.svg" id="1_yjt17"]
+[ext_resource type="Script" uid="uid://b6it5tqtpcxqo" path="res://static_body_2d.gd" id="1_ypqmy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ypqmy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yjt17")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dyby8"]
+size = Vector2(101.5, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7r4uk"]
+size = Vector2(27, 32)
+
+[node name="chef" type="StaticBody2D"]
+script = ExtResource("1_ypqmy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+self_modulate = Color(0.945098, 0, 0, 1)
+position = Vector2(-27, -7)
+scale = Vector2(0.226563, 0.265625)
+sprite_frames = SubResource("SpriteFrames_ypqmy")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(10.25, -17)
+shape = SubResource("RectangleShape2D_dyby8")
+debug_color = Color(0.565817, 0.39219, 1, 0.42)
+
+[node name="itemsview" type="Node2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-27.5, -7)
+shape = SubResource("RectangleShape2D_7r4uk")
